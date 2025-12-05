@@ -1,0 +1,87 @@
+country_ISO,country_name,wb_matched_name,income_level,imf_debt
+AFG,"Afghanistan, Islamic Republic of",Afghanistan,LIC,364808000.0
+ALB,Albania,Albania,UMC,26295840.0
+AGO,Angola,Angola,LMC,2660908340.0
+ARG,Argentina,Argentina,UMC,41789000000.0
+ARM,"Armenia, Republic of",Armenia,UMC,72823096.0
+BGD,Bangladesh,Bangladesh,LMC,2886573000.0
+BRB,Barbados,Barbados,HIC,409962522.0
+BEN,Benin,Benin,LMC,741538625.0
+BIH,Bosnia and Herzegovina,Bosnia and Herzegovina,UMC,36990625.0
+BFA,Burkina Faso,Burkina Faso,LIC,327709000.0
+BDI,Burundi,Burundi,LIC,100100000.0
+CPV,Cabo Verde,Cabo Verde,UMC,74256000.0
+CMR,Cameroon,Cameroon,LMC,1230270000.0
+CAF,Central African Republic,Central African Republic,LIC,225080900.0
+TCD,Chad,Chad,LIC,456783000.0
+COL,Colombia,Colombia,UMC,0.0
+COM,Comoros,Comoros,LMC,22853420.0
+COD,"Congo, Democratic Republic of","Congo, Dem. Rep.",LIC,1926200002.0
+COG,"Congo, Republic of","Congo, Rep.",LMC,349920000.0
+CRI,Costa Rica,Costa Rica,HIC,1791590000.0
+CIV,Cote d'Ivoire,Cote d'Ivoire,LMC,3083007108.0
+DJI,Djibouti,Djibouti,LMC,28620000.0
+DMA,Dominica,Dominica,UMC,9252000.0
+ECU,Ecuador,Ecuador,UMC,6931000008.0
+EGY,Egypt,"Egypt, Arab Rep.",LMC,6730388354.0
+SLV,El Salvador,El Salvador,UMC,172320000.0
+GNQ,Equatorial Guinea,Equatorial Guinea,UMC,45590251.0
+ETH,Ethiopia,Ethiopia,LIC,1593683500.0
+GAB,Gabon,Gabon,UMC,395060000.0
+GMB,"Gambia, The","Gambia, The",LIC,126020000.0
+GEO,Georgia,Georgia,UMC,349166667.0
+GHA,Ghana,Ghana,LMC,2583583500.0
+GRD,Grenada,Grenada,UMC,16160000.0
+GIN,Guinea,Guinea,LMC,314378000.0
+GNB,Guinea-Bissau,Guinea-Bissau,LIC,55317400.0
+HTI,Haiti,Haiti,LMC,161752500.0
+HND,Honduras,Honduras,LMC,485012527.0
+JAM,Jamaica,Jamaica,UMC,590870000.0
+JOR,Jordan,Jordan,LMC,1507640085.0
+KEN,Kenya,Kenya,LMC,2955969067.0
+XKX,Kosovo,Kosovo,UMC,142072000.0
+KGZ,Kyrgyz Republic,Kyrgyz Republic,LMC,68502400.0
+LSO,Lesotho,Lesotho,LMC,11660000.0
+LBR,Liberia,Liberia,LIC,192326800.0
+MDG,Madagascar,Madagascar,LIC,735782400.0
+MWI,Malawi,Malawi,LIC,284027000.0
+MDV,Maldives,Maldives,UMC,19080000.0
+MLI,Mali,Mali,LIC,375665840.0
+MRT,Mauritania,Mauritania,LMC,319940001.0
+MDA,"Moldova, Republic of",Moldova,UMC,719352928.0
+MNG,Mongolia,Mongolia,UMC,65227733.0
+MAR,Morocco,Morocco,LMC,937500000.0
+MOZ,Mozambique,Mozambique,LIC,514040000.0
+MMR,Myanmar,Myanmar,LMC,193793750.0
+NAM,Namibia,Namibia,LMC,47775000.0
+NPL,Nepal,Nepal,LMC,392310000.0
+NIC,Nicaragua,Nicaragua,LMC,54163750.0
+NER,Niger,Niger,LIC,426360500.0
+MKD,"North Macedonia, Republic of",North Macedonia,UMC,203440000.0
+PAK,Pakistan,Pakistan,LMC,6590333340.0
+PNG,Papua New Guinea,Papua New Guinea,LMC,725130000.0
+PRY,Paraguay,Paraguay,UMC,146000000.0
+RWA,Rwanda,Rwanda,LIC,594742500.0
+LCA,St. Lucia,St. Lucia,UMC,19260000.0
+VCT,St. Vincent and the Grenadines,St. Vincent and the Grenadines,UMC,18702450.0
+WSM,Samoa,Samoa,UMC,14580000.0
+STP,Sao Tome & Principe,Sao Tome and Principe,LMC,29902353.0
+SEN,Senegal,Senegal,LMC,947093487.0
+SRB,"Serbia, Republic of",Serbia,UMC,949460000.0
+SYC,Seychelles,Seychelles,HIC,106306500.0
+SLE,Sierra Leone,Sierra Leone,LIC,316952400.0
+SLB,Solomon Islands,Solomon Islands,LMC,6266719.0
+MLI,Somalia,Mali,LIC,94500000.0
+SSD,South Sudan,South Sudan,LIC,246000000.0
+LKA,Sri Lanka,Sri Lanka,LMC,1661013852.0
+SDN,Sudan,Sudan,LIC,991551000.0
+SUR,Suriname,Suriname,UMC,430700000.0
+TJK,"Tajikistan, Republic of",Tajikistan,LMC,125280000.0
+TZA,Tanzania,Tanzania,LMC,1335730000.0
+TGO,Togo,Togo,LIC,319556000.0
+TON,Tonga,Tonga,UMC,13800000.0
+TUN,Tunisia,Tunisia,LMC,463001582.0
+UGA,Uganda,Uganda,LIC,992750000.0
+UKR,Ukraine,Ukraine,UMC,10330299173.0
+UZB,"Uzbekistan, Republic of",Uzbekistan,LMC,82845000.0
+ZMB,Zambia,Zambia,LMC,1132740000.0

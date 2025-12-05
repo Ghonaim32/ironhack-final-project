@@ -1,0 +1,128 @@
+country_ISO,country,col_years,col_count,id,income_level
+DZA,Algeria,114.0,1,DZA,UMC
+AGO,Angola,399.0,1,AGO,LMC
+ATG,Antigua & Barbuda,349.0,1,ATG,HIC
+ARG,Argentina,239.0,1,ARG,UMC
+AUS,Australia,90.0,1,AUS,HIC
+BHS,Bahamas,190.0,1,BHS,HIC
+BHR,Bahrain,110.0,1,BHR,HIC
+BGD,Bangladesh,90.0,1,BGD,LMC
+BRB,Barbados,339.0,1,BRB,HIC
+BLZ,Belize,521.0,2,BLZ,UMC
+BEN,Benin,66.0,1,BEN,LMC
+BTN,Bhutan,39.0,1,BTN,LMC
+BOL,Bolivia,266.0,1,BOL,LMC
+BWA,Botswana,71.0,1,BWA,UMC
+BRA,Brazil,289.0,1,BRA,UMC
+BRN,Brunei,96.0,1,BRN,HIC
+BFA,Burkina Faso,65.0,1,BFA,LIC
+BDI,Burundi,62.0,2,BDI,LIC
+KHM,Cambodia,69.0,1,KHM,LMC
+CMR,Cameroon,70.0,2,CMR,LMC
+CAN,Canada,311.0,2,CAN,HIC
+CPV,Cape Verde,513.0,1,CPV,UMC
+CAF,Central African Republic,54.0,1,CAF,LIC
+TCD,Chad,50.0,1,TCD,LIC
+CHL,Chile,277.0,1,CHL,HIC
+COL,Colombia,295.0,1,COL,UMC
+COM,Comoros,61.0,1,COM,LMC
+COG,Congo - Brazzaville,78.0,1,COG,LMC
+COG,Congo - Kinshasa,75.0,1,COG,LMC
+CRI,Costa Rica,297.0,1,CRI,HIC
+CUB,Cuba,388.0,1,CUB,UMC
+CYP,Cyprus,46.0,1,CYP,HIC
+CIV,Côte d’Ivoire,71.0,1,CIV,LMC
+DJI,Djibouti,93.0,1,DJI,LMC
+DMA,Dominica,304.0,2,DMA,UMC
+DOM,Dominican Republic,370.0,1,DOM,UMC
+ECU,Ecuador,294.0,1,ECU,UMC
+EGY,Egypt,53.0,1,EGY,LMC
+SLV,El Salvador,293.0,1,SLV,UMC
+GNQ,Equatorial Guinea,140.0,3,GNQ,UMC
+ERI,Eritrea,61.0,2,ERI,LIC
+SWZ,Eswatini,65.0,1,SWZ,LMC
+FJI,Fiji,96.0,1,FJI,UMC
+GAB,Gabon,74.0,1,GAB,UMC
+GMB,Gambia,77.0,1,GMB,LIC
+GHA,Ghana,456.0,3,GHA,LMC
+GRD,Grenada,324.0,2,GRD,UMC
+GTM,Guatemala,297.0,1,GTM,UMC
+GIN,Guinea,77.0,1,GIN,LMC
+GNB,Guinea-Bissau,95.0,1,GNB,LIC
+GUY,Guyana,387.0,2,GUY,HIC
+HTI,Haiti,139.0,1,HTI,LMC
+HND,Honduras,297.0,1,HND,LMC
+IND,India,90.0,1,IND,LMC
+IDN,Indonesia,339.0,1,IDN,UMC
+IRQ,Iraq,12.0,1,IRQ,UMC
+ISR,Israel,25.0,1,ISR,HIC
+JAM,Jamaica,453.0,2,JAM,UMC
+JOR,Jordan,23.0,1,JOR,LMC
+KEN,Kenya,68.0,1,KEN,LMC
+KIR,Kiribati,87.0,1,KIR,LMC
+KWT,Kuwait,47.0,1,KWT,HIC
+LAO,Laos,61.0,1,LAO,LMC
+LBN,Lebanon,23.0,1,LBN,LMC
+LSO,Lesotho,82.0,1,LSO,LMC
+LBY,Libya,36.0,2,LBY,UMC
+MDG,Madagascar,65.0,1,MDG,LIC
+MWI,Malawi,73.0,1,MWI,LIC
+MYS,Malaysia,205.0,2,MYS,UMC
+MDV,Maldives,78.0,1,MDV,UMC
+MLI,Mali,56.0,1,MLI,LIC
+MHL,Marshall Islands,29.0,1,MHL,UMC
+MRT,Mauritania,57.0,1,MRT,LMC
+MUS,Mauritius,253.0,2,MUS,UMC
+MEX,Mexico,300.0,1,MEX,UMC
+FSM,Micronesia (Federated States of),249.0,1,FSM,LMC
+MAR,Morocco,135.0,2,MAR,LMC
+MOZ,Mozambique,90.0,1,MOZ,LIC
+MMR,Myanmar (Burma),62.0,1,MMR,LMC
+NAM,Namibia,35.0,2,NAM,LMC
+NRU,Nauru,80.0,2,NRU,HIC
+NZL,New Zealand,80.0,1,NZL,HIC
+NIC,Nicaragua,297.0,1,NIC,LMC
+NER,Niger,38.0,1,NER,LIC
+NGA,Nigeria,61.0,1,NGA,LMC
+PAK,Pakistan,90.0,1,PAK,LMC
+PLW,Palau,42.0,2,PLW,HIC
+PAN,Panama,302.0,1,PAN,HIC
+PNG,Papua New Guinea,36.0,1,PNG,LMC
+PRY,Paraguay,274.0,1,PRY,UMC
+PER,Peru,291.0,1,PER,UMC
+PHL,Philippines,333.0,1,PHL,LMC
+QAT,Qatar,55.0,1,QAT,HIC
+RWA,Rwanda,56.0,2,RWA,LIC
+WSM,Samoa,20.0,2,WSM,UMC
+SEN,Senegal,230.0,2,SEN,LMC
+SYC,Seychelles,200.0,2,SYC,HIC
+SLE,Sierra Leone,65.0,1,SLE,LIC
+SGP,Singapore,137.0,1,SGP,HIC
+SLB,Solomon Islands,118.0,2,SLB,LMC
+MLI,Somalia,103.0,2,MLI,LIC
+ZAF,South Africa,260.0,2,ZAF,UMC
+LKA,Sri Lanka,187.0,2,LKA,LMC
+KNA,St. Kitts & Nevis,360.0,1,KNA,HIC
+LCA,St. Lucia,329.0,2,LCA,UMC
+VCT,St. Vincent & Grenadines,217.0,1,VCT,UMC
+SDN,Sudan,58.0,1,SDN,LIC
+SUR,Suriname,307.0,1,SUR,UMC
+SYR,Syria,23.0,1,SYR,LIC
+STP,São Tomé & Príncipe,453.0,1,STP,LMC
+TZA,Tanzania,71.0,2,TZA,LMC
+TLS,Timor-Leste,333.0,1,TLS,LMC
+TGO,Togo,69.0,2,TGO,LIC
+TON,Tonga,70.0,1,TON,UMC
+TTO,Trinidad & Tobago,370.0,2,TTO,HIC
+TUN,Tunisia,75.0,1,TUN,LMC
+TUV,Tuvalu,87.0,1,TUV,UMC
+UGA,Uganda,68.0,1,UGA,LIC
+ARE,United Arab Emirates,79.0,1,ARE,HIC
+USA,United States,176.0,1,USA,HIC
+URY,Uruguay,345.0,2,URY,HIC
+VUT,Vanuatu,167.0,2,VUT,LMC
+VEN,Venezuela,265.0,1,VEN,UMC
+VNM,Vietnam,67.0,1,VNM,LMC
+YEM,Yemen,8.0,1,YEM,LIC
+ZMB,Zambia,41.0,1,ZMB,LMC
+ZWE,Zimbabwe,57.0,1,ZWE,LMC
